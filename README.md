@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Saransh Sangal  
 
 ## 👨‍💻 About Me  
-- 💡 Passionate about **Web Development** & **Machine Learning**  
+- 💡 Passionate about **Web Development** & **Artificial Intelligence**  
 - 🌱 **Full Stack (MERN) Developer** and currently learning **DSA with C++**  
 - 🎯 Aspiring developer eager to contribute to impactful projects  
 - 😄 Pronouns: **He/Him**
